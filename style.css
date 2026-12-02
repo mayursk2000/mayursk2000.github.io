@@ -269,7 +269,7 @@ a.go { align-self: flex-start; }
 .research-list a { font-weight: 500; }
 
 /* achievements */
-.ach { list-style: none; padding: 0; margin: 16px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.ach { list-style: none; padding: 0; margin: 16px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
 .ach li { display: flex; flex-direction: column; gap: 2px; padding: 16px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--surface); }
 .ach-logo {
   width: 40px; height: 40px; margin-bottom: 10px; background: var(--logo-bg); border: 1px solid var(--line);
@@ -300,6 +300,10 @@ a.plain-link:hover { color: var(--accent); }
 .proj.featured .metrics b { font-size: 1.3rem; }
 .metrics span { font-size: 0.76rem; color: var(--muted); line-height: 1.35; }
 .proj:not(.featured) p:not(.kicker) { font-size: 0.86rem; }
+
+.ach-list { margin: 18px 0 0; padding-left: 18px; color: var(--fg-2); }
+.ach-list li { margin-bottom: 6px; }
+.ach-list li::marker { color: var(--accent); }
 
 /* RESPONSIVE */
 @media (max-width: 1024px) {
