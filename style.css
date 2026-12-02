@@ -142,17 +142,21 @@ section { padding: 16px 0 36px; }
   background: var(--accent); color: var(--accent-ink); letter-spacing: 0.02em;
 }
 .venue-alt { background: transparent; color: var(--fg); border: 1px solid var(--line-strong); }
-.pub-title { font-weight: 600; margin: 0 0 3px; line-height: 1.4; }
+.pub-title { display: block; font-weight: 600; margin: 0 0 3px; line-height: 1.4; color: var(--fg); }
+a.pub-title:hover { color: var(--accent); }
+a.pub-title::after { content: " \2197"; color: var(--accent); font-weight: 400; }
 .pub-desc { margin: 0; color: var(--muted); font-size: 0.92rem; }
 
 /* projects: ruled 3-column grid */
-.projects { display: grid; grid-template-columns: repeat(3, 1fr); border-left: 1px solid var(--line); margin-top: 18px; }
+.projects { display: grid; grid-template-columns: repeat(2, 1fr); border-left: 1px solid var(--line); margin-top: 18px; }
 .proj {
   padding: 18px 18px 16px; border-right: 1px solid var(--line); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
   display: flex; flex-direction: column; background: var(--surface);
   transition: background .2s var(--ease);
 }
-.proj:hover { background: var(--accent-wash); }
+.proj:hover { background: var(--accent-wash); text-decoration: none; }
+a.proj { color: inherit; }
+.go { font: 500 0.74rem var(--mono); color: var(--accent); margin-top: 10px; }
 .kicker { font: 500 0.7rem var(--mono); color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 6px; }
 .proj h3 { margin: 0 0 8px; font-size: 1.02rem; line-height: 1.3; }
 .proj p { margin: 0 0 12px; font-size: 0.9rem; color: var(--fg-2); }
@@ -176,12 +180,34 @@ section { padding: 16px 0 36px; }
 .foot { border-top: 1px solid var(--line); padding-top: 20px; font: 400 0.76rem var(--mono); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
 .foot p { margin: 0; }
 
+/* story timeline */
+.story { list-style: none; margin: 18px 0 0; padding: 0; position: relative; }
+.story::before { content: ""; position: absolute; left: 27px; top: 6px; bottom: 6px; width: 1px; background: var(--line); }
+.story li { display: grid; grid-template-columns: 56px 1fr; gap: 20px; padding: 0 0 22px; position: relative; }
+.story li:last-child { padding-bottom: 0; }
+.yr {
+  justify-self: center; align-self: start; position: relative; z-index: 1;
+  font: 600 0.72rem/1 var(--mono); padding: 6px 7px; background: var(--bg);
+  border: 1px solid var(--line-strong); color: var(--fg);
+}
+.story .now .yr { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.story h3 { margin: 0 0 4px; font-size: 1.02rem; }
+.story p { margin: 0; color: var(--fg-2); max-width: 62ch; }
+
+.award { font-size: 0.88rem; margin: 2px 0 8px !important; color: var(--fg) !important; }
+.award::before { content: "\2605  "; color: var(--accent); }
+
+.scores { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--line); margin-top: 8px; background: var(--surface); }
+.scores div { padding: 14px 16px; border-right: 1px solid var(--line); display: flex; flex-direction: column; }
+.scores div:last-child { border-right: none; }
+.scores b { font: 600 1.15rem var(--mono); color: var(--accent); }
+.scores span { font-size: 0.82rem; color: var(--muted); }
+
 /* RESPONSIVE */
 @media (max-width: 1024px) {
   .layout { grid-template-columns: 290px 1fr; }
   .side-inner { padding: 40px 24px 32px 20px; }
   main { padding: 32px 20px 32px 36px; }
-  .projects { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 768px) {
   .layout { display: block; }
@@ -200,6 +226,10 @@ section { padding: 16px 0 36px; }
   .skills { grid-template-columns: 1fr; }
   .skills dt { border-bottom: none; padding-bottom: 0; }
   .honors { grid-template-columns: 1fr; }
+  .scores { grid-template-columns: 1fr; }
+  .scores div { border-right: none; border-bottom: 1px solid var(--line); }
+  .story::before { left: 21px; }
+  .story li { grid-template-columns: 44px 1fr; gap: 14px; }
   .certs { columns: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
