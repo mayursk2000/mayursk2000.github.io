@@ -229,6 +229,8 @@ a.go { align-self: flex-start; }
   transition: color .2s var(--ease), border-color .2s var(--ease), transform .2s var(--ease);
 }
 .socials a:hover { color: var(--accent); border-color: var(--accent); transform: translateY(-1px); text-decoration: none; }
+.socials a.resume { width: auto; padding: 0 12px; display: flex; gap: 6px; font: 500 0.78rem var(--mono); color: var(--accent-ink); background: var(--accent); border-color: var(--accent); }
+.socials a.resume:hover { color: var(--accent-ink); filter: brightness(1.1); }
 .socials .loc { display: flex; align-items: center; gap: 5px; font-size: 0.84rem; color: var(--muted); margin-left: 6px; }
 
 /* promotion ladder */
