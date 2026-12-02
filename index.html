@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mayur Kulkarni | AI Engineer, LLM Agents and Database Systems</title>
-  <meta name="description" content="Mayur Kulkarni: AI engineer building LLM agents, Text to SQL and agent safety systems. Applied AI Engineer at Adobe, former Software Engineer II at Cisco, Columbia MS Data Science and AI, IIT Guwahati. Published at EMNLP 2026 and VLDB 2026.">
+  <meta name="description" content="Mayur Kulkarni: AI engineer building production LLM agents, Text to SQL and agent safety systems. AI Engineer Intern at Adobe, former Software Engineer II at Cisco, Columbia MS Data Science and AI, IIT Guwahati. Published at EMNLP 2026 and VLDB 2026.">
   <meta name="author" content="Mayur Kulkarni">
   <link rel="canonical" href="https://mayursk2000.github.io/">
 
@@ -58,8 +58,6 @@
       </div>
 
       <h1>Mayur Kulkarni</h1>
-      <p class="headline">I ship LLM agents to production, and make them safe enough to trust.</p>
-      <p class="intro">3 years of distributed systems at Cisco. Production Text to SQL agents at Adobe. Agent safety research at EMNLP and VLDB.</p>
 
       <ul class="socials">
         <li><a href="mailto:mayur.kulkarni@columbia.edu" aria-label="Email" title="mayur.kulkarni@columbia.edu"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></li>
@@ -94,9 +92,9 @@
       <p class="lede">I build production AI systems where <b>agentic AI</b>, <b>data infrastructure</b> and <b>reliable software engineering</b> meet.</p>
       <dl class="about">
         <dt>Industry</dt>
-        <dd>At <b>Adobe</b> I work on applied AI and agentic systems: Text to SQL, evaluation, observability and context aware intelligence platforms that reason over market data.</dd>
+        <dd>At <b>Adobe</b> I shipped a Text to SQL agent to business teams, plus the evaluation and observability tooling to keep it trustworthy in production.</dd>
         <dt>Research</dt>
-        <dd>At Columbia's <b>Data Agents Process Lab</b> I make LLM agents safer and more reliable with deterministic data flow control, provenance tracking, graph based schema linking and runtime policy enforcement. This work appears at <b>VLDB</b> and <b>EMNLP</b>.</dd>
+        <dd>At Columbia's <b>Data Agents Process Lab</b> I make LLM agents safer and more reliable by enforcing policy at runtime, borrowing ideas from databases. Published at <b>VLDB</b> and <b>EMNLP</b>.</dd>
         <dt>Before</dt>
         <dd>Software Engineer II on <b>Cisco's</b> Webex Cloud Platforms team, working across LLM powered log intelligence, cloud infrastructure, observability, CI/CD and security.</dd>
         <dt>Academics</dt>
@@ -114,7 +112,7 @@
         <div class="logo"><img src="assets/logos/adobe.svg" alt="Adobe logo" loading="lazy"></div>
         <div class="body">
           <div class="row"><h3>Adobe</h3><span class="when">Jun 2026 to Sep 2026</span></div>
-          <p class="role">Applied AI Engineer Intern, AI Strategy &amp; Innovation <span class="muted">&middot; San Jose, CA</span></p>
+          <p class="role">AI Engineer Intern, AI Strategy &amp; Innovation <span class="muted">&middot; San Jose, CA</span></p>
           <ul>
             <li>Shipped an agentic <b>Text to SQL</b> system on Adobe OneAI, embedded with analysts, PMMs and executives in Growth Marketing &amp; Insights. It answers market sizing and projection questions over <b>~5B user base estimates</b> and updates the analytics UI in context. Earned <b>CMO level visibility</b>.</li>
             <li>Built OneAI's batch <b>evaluation and observability framework</b> for single and multi turn agents: generated SQL, retrieval, tool calls, routing, latency and quality, tracked before every rollout.</li>
@@ -130,7 +128,7 @@
           <div class="row"><h3>Cisco <span class="muted">&middot; Webex Cloud Platforms</span></h3><span class="when">Aug 2022 to Jul 2025 &middot; 3 yrs</span></div>
           <div class="ladder">
             <div class="step">
-              <div class="step-head"><span class="step-role">Software Engineer II</span><span class="badge">Promoted</span><span class="when">Jan 2024 to Jul 2025</span></div>
+              <div class="step-head"><span class="step-role">Software Engineer II</span><span class="when">Jan 2024 to Jul 2025</span></div>
               <ul>
                 <li>Architected an <b>LLM log intelligence platform</b> (Spring Boot, Ollama) that classifies and diagnoses 100K daily logs. Mean time to repair dropped <b>40%</b>.</li>
                 <li>Led <b>5 engineers</b> on a CI/CD security pipeline (Jenkins, Corona, SOLIS). Vulnerability detection went from <b>2 days to 15 minutes</b>.</li>
@@ -160,32 +158,29 @@
         <div class="body">
           <div class="row"><h3>Data Agents Process Lab (DAPLab), Columbia</h3><span class="when">Jan 2026 to present</span></div>
           <p class="role">Graduate Research Assistant</p>
-          <p>We model an agent's execution as database tables, then enforce policy on how data flows through it. What I built:</p>
-          <ul>
-            <li>Custom <b>async stream operators in C++ for DuckDB</b> that route policy violations out of the query execution path.</li>
-            <li><b>Provenance aware query rewriting</b> that injects data flow predicates at runtime using provenance semirings.</li>
-            <li>A <b>multi LLM consensus pipeline</b> (Claude, GPT, Gemini) that extracts policy graphs from legal text like the US Code.</li>
+          <p class="focus">Making LLM agents <b>safe and reliable</b>: enforce policy on what an agent does at runtime, and help it recover instead of just blocking it.</p>
+          <ul class="research-list">
+            <li>
+              <span class="venue">VLDB 2026</span>
+              <div>
+                <p><b>Agent safety.</b> Co-authored <a href="https://www.novasworkshop.org/accepted-papers" target="_blank" rel="noopener">Deterministic Data Flow Control Improves Agent Utility and Reduces Safety Violations</a>. Cuts attack success by up to <b>67%</b> across 4 safety benchmarks, ahead of <b>9 state of the art defenses</b>. <span class="muted">NOVAS Workshop at VLDB.</span></p>
+              </div>
+            </li>
+            <li>
+              <span class="venue">EMNLP 2026</span>
+              <div>
+                <p><b>Safety without losing utility.</b> Co-authored <a href="https://openreview.net/forum?id=zr97LmuI1t" target="_blank" rel="noopener">Environment Steering</a>. Provenance aware runtime enforcement plus constraint aware retries steer agents back to safe paths: <b>0% attack success</b> on AgentDyn while task success goes up.</p>
+              </div>
+            </li>
+            <li>
+              <span class="venue venue-alt">Jane Street</span>
+              <div>
+                <p><b>Reliable Text to SQL.</b> Built <a href="https://www.linkedin.com/in/kulkarni-mayur/overlay/Project/995848006/treasury/?profileId=ACoAACgGRRkBLuyeQvr8HUDaJLidkkbW9K9m_5A" target="_blank" rel="noopener">deterministic graph based schema linking</a>, improving BIRD join accuracy by <b>8.1%</b> and execution accuracy by <b>2.2%</b>. Presented at Northeast AI Agents Day, Jane Street NYC.</p>
+              </div>
+            </li>
           </ul>
         </div>
       </article>
-
-      <h3 class="sub">Publications</h3>
-      <ol class="pubs">
-        <li>
-          <span class="venue">EMNLP 2026</span>
-          <div>
-            <a class="pub-title" href="https://openreview.net/forum?id=zr97LmuI1t" target="_blank" rel="noopener">Environment Steering: Using Data Flow Control to Improve Agent Utility and Safety</a>
-            <p class="pub-desc">Instead of only blocking unsafe tool calls, the environment tells the agent what went wrong and steers it to a safe path. On AgentDyn: <b>0% attack success</b> while task success goes up.</p>
-          </div>
-        </li>
-        <li>
-          <span class="venue">VLDB 2026</span>
-          <div>
-            <a class="pub-title" href="https://www.novasworkshop.org/accepted-papers" target="_blank" rel="noopener">Deterministic Data Flow Control Improves Agent Utility and Reduces Safety Violations</a>
-            <p class="pub-desc">Declarative constraints over agent state cut attack success by up to <b>67%</b> across 4 benchmarks and beat <b>9 state of the art defenses</b>. <span class="muted">NOVAS Workshop at VLDB.</span></p>
-          </div>
-        </li>
-      </ol>
     </section>
 
     <!-- 03 ACADEMICS -->
@@ -234,13 +229,6 @@
       <header class="sec-head"><i>04</i><h2>Projects</h2></header>
       <div class="projects">
         <article class="proj">
-          <p class="kicker">Text to SQL &middot; Presented at Jane Street</p>
-          <h3><a href="https://www.linkedin.com/in/kulkarni-mayur/overlay/Project/995848006/treasury/?profileId=ACoAACgGRRkBLuyeQvr8HUDaJLidkkbW9K9m_5A" target="_blank" rel="noopener">Deterministic Schema Linking &amp; Graph Based Query Synthesis</a></h3>
-          <p>A 5 stage pipeline that prunes huge schemas to the minimal join subgraph using foreign keys, retrieves with dense plus sparse search and RRF, then generates SQL with Qwen 32B. A rewriter rolls back bad queries.</p>
-          <p class="nums"><b>74.4%</b> join accuracy &middot; <b>+8.1%</b> join, <b>+2.2%</b> execution on BIRD</p>
-          <a class="go" href="https://www.linkedin.com/in/kulkarni-mayur/overlay/Project/995848006/treasury/?profileId=ACoAACgGRRkBLuyeQvr8HUDaJLidkkbW9K9m_5A" target="_blank" rel="noopener">View project &#8599;</a>
-        </article>
-        <article class="proj">
           <p class="kicker">Privacy &middot; AI security</p>
           <h3><a href="https://github.com/mayursk2000/LLM_based_Gen_AI/blob/main/SafeCoarsen_Research_Report.pdf" target="_blank" rel="noopener">SafeCoarsen: Privacy First Analytics for LLM Agents</a></h3>
           <p>A sqlglot guardrail for natural language analytics. It rewrites agent generated SQL so results never expose groups small enough to identify a person, and enforces access policies along the way.</p>
@@ -282,20 +270,17 @@
     <!-- 06 ACHIEVEMENTS -->
     <section id="achievements">
       <header class="sec-head"><i>06</i><h2>Achievements</h2></header>
-      <div class="scores">
-        <div><b>170 / 170</b><span>GRE Quant (327 overall)</span></div>
-        <div><b>Top 1%</b><span>JEE Advanced 2018</span></div>
-        <div><b>AIR 647</b><span>KVPY Fellowship</span></div>
-      </div>
-      <ul class="honors">
-        <li><b>LeetCode Knight</b><span>Max rating 1863, peak global rank 407</span></li>
-        <li><b>IRIS National Finalist</b><span>Intel and DST, Government of India, 2014</span></li>
-        <li><b>NTSE Scholar</b><span>State rank 14, Karnataka, 2016</span></li>
-        <li><b>INSPIRE Scholarship</b><span>DST, Government of India</span></li>
-        <li><b>INK Talks Guest Invitee</b><span>Showcased an NFC based car engine disabler, 2015</span></li>
+      <ul class="ach">
+        <li><span class="ach-logo"><img src="assets/logos/leetcode.png" alt="LeetCode" loading="lazy"></span><b>Knight</b><span>LeetCode &middot; 1863, global rank 407</span></li>
+        <li><span class="ach-logo"><img src="assets/logos/gre.png" alt="GRE" loading="lazy"></span><b>170 / 170</b><span>GRE Quant &middot; 327 overall</span></li>
+        <li><span class="ach-logo txt">JEE</span><b>Top 1%</b><span>JEE Advanced 2018</span></li>
+        <li><span class="ach-logo txt">KVPY</span><b>AIR 647</b><span>KVPY Fellow 2017</span></li>
+        <li><span class="ach-logo txt">NTSE</span><b>Rank 14</b><span>NTSE &middot; Karnataka 2016</span></li>
+        <li><span class="ach-logo"><img src="assets/logos/intel.png" alt="Intel" loading="lazy"></span><b>Finalist</b><span>IRIS national science fair</span></li>
+        <li><span class="ach-logo txt">DST</span><b>INSPIRE</b><span>Scholar, Govt. of India</span></li>
+        <li><span class="ach-logo txt">INK</span><b>Invited</b><span>INK Talks 2015</span></li>
       </ul>
     </section>
-
     <footer class="foot">
       <p>&copy; <span id="year">2026</span> Mayur Kulkarni</p>
       <p class="muted">Hosted on GitHub Pages</p>

@@ -148,7 +148,7 @@ a.pub-title::after { content: " \2197"; color: var(--accent); font-weight: 400; 
 .pub-desc { margin: 0; color: var(--muted); font-size: 0.92rem; }
 
 /* projects: ruled 3-column grid */
-.projects { display: grid; grid-template-columns: repeat(2, 1fr); border-left: 1px solid var(--line); margin-top: 18px; }
+.projects { display: grid; grid-template-columns: repeat(3, 1fr); border-left: 1px solid var(--line); margin-top: 18px; }
 .proj {
   padding: 18px 18px 16px; border-right: 1px solid var(--line); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
   display: flex; flex-direction: column; background: var(--surface);
@@ -259,8 +259,29 @@ a.go { align-self: flex-start; }
 .highlight .when { margin-left: auto; }
 #achievements .scores { margin: 16px 0 6px; }
 
+/* research */
+.focus { color: var(--fg) !important; margin: 4px 0 12px !important; }
+.research-list { list-style: none; padding: 0 !important; margin: 0 !important; }
+.research-list li { display: grid; grid-template-columns: 92px 1fr; gap: 14px; padding: 12px 0; border-top: 1px dashed var(--line); margin: 0 !important; }
+.research-list p { margin: 0 !important; }
+.research-list a { font-weight: 500; }
+
+/* achievements */
+.ach { list-style: none; padding: 0; margin: 16px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.ach li { display: flex; flex-direction: column; gap: 2px; padding: 16px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--surface); }
+.ach-logo {
+  width: 40px; height: 40px; margin-bottom: 10px; background: var(--logo-bg); border: 1px solid var(--line);
+  display: grid; place-items: center; padding: 6px;
+}
+.ach-logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.ach-logo.txt { font: 700 0.62rem var(--mono); color: #18181b; letter-spacing: 0.02em; }
+.ach b { font: 600 1.1rem var(--mono); color: var(--accent); }
+.ach li > span:last-child { font-size: 0.8rem; color: var(--muted); line-height: 1.35; }
+
 /* RESPONSIVE */
 @media (max-width: 1024px) {
+  .projects { grid-template-columns: 1fr 1fr; }
+  .ach { grid-template-columns: repeat(2, 1fr); }
   .layout { grid-template-columns: 290px 1fr; }
   .side-inner { padding: 40px 24px 32px 20px; }
   main { padding: 32px 20px 32px 36px; }
@@ -282,6 +303,9 @@ a.go { align-self: flex-start; }
   .skills { grid-template-columns: 1fr; }
   .skills dt { border-bottom: none; padding-bottom: 0; }
   .honors { grid-template-columns: 1fr; }
+  .ach { grid-template-columns: repeat(2, 1fr); }
+  .research-list li { grid-template-columns: 1fr; gap: 6px; }
+  .research-list .venue { justify-self: start; padding: 6px 10px; }
   .about, .coursework { grid-template-columns: 1fr; }
   .about dd, .coursework dd { border-top: none; padding-top: 0; }
   .scores { grid-template-columns: 1fr; }
