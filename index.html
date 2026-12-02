@@ -40,7 +40,7 @@
   <script>
     (function () {
       var s = localStorage.getItem('theme');
-      if (s ? s === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.dataset.theme = 'dark';
+      if (s !== 'light') document.documentElement.dataset.theme = 'dark';
     })();
   </script>
 </head>
@@ -58,27 +58,23 @@
       </div>
 
       <h1>Mayur Kulkarni</h1>
-      <p class="title">AI Engineering @ Adobe &middot; Columbia MSDS &middot; Ex Cisco SWE II &middot; IIT Guwahati &middot; EMNLP &middot; VLDB</p>
+      <p class="headline">I ship LLM agents to production, and make them safe enough to trust.</p>
+      <p class="intro">3 years of distributed systems at Cisco. Production Text to SQL agents at Adobe. Agent safety research at EMNLP and VLDB.</p>
 
-      <p class="intro">AI Systems and Platforms. I turn capable models into reliable production systems.</p>
-
-      <p class="open"><span class="dot" aria-hidden="true"></span>Open to full time roles from Jan 2027: AI Engineering, SWE, FDE</p>
-
-      <ul class="contact">
-        <li><a href="mailto:mayur.kulkarni@columbia.edu">mayur.kulkarni@columbia.edu</a></li>
-        <li><a href="https://www.linkedin.com/in/kulkarni-mayur" target="_blank" rel="noopener">linkedin.com/in/kulkarni-mayur</a></li>
-        <li><a href="https://github.com/mayursk2000" target="_blank" rel="noopener">github.com/mayursk2000</a></li>
-        <li class="muted">New York, NY</li>
+      <ul class="socials">
+        <li><a href="mailto:mayur.kulkarni@columbia.edu" aria-label="Email" title="mayur.kulkarni@columbia.edu"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/in/kulkarni-mayur" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li>
+        <li><a href="https://github.com/mayursk2000" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></a></li>
+        <li class="loc"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>New York, NY</li>
       </ul>
-
       <nav class="index" aria-label="Sections">
         <a href="#about"><i>00</i>About</a>
         <a href="#industry"><i>01</i>Industry</a>
         <a href="#research"><i>02</i>Research</a>
         <a href="#academics"><i>03</i>Academics</a>
         <a href="#projects"><i>04</i>Projects</a>
-        <a href="#capabilities"><i>05</i>Capabilities</a>
-        <a href="#honors"><i>06</i>Honors</a>
+        <a href="#skills"><i>05</i>Skills</a>
+        <a href="#achievements"><i>06</i>Achievements</a>
       </nav>
 
       <button id="theme-toggle" type="button" aria-label="Switch color theme">
@@ -106,7 +102,7 @@
         <dt>Academics</dt>
         <dd>MS in Data Science and AI at <b>Columbia</b> and TA for LLM Based Generative AI. B.Tech from <b>IIT Guwahati</b> as an Institute Merit Scholar.</dd>
         <dt>Interests</dt>
-        <dd>LLM agents, AI systems, Text to SQL, retrieval, AI safety, distributed systems and cloud platforms.</dd>
+        <dd><b>AI:</b> LLM agents, Text to SQL, retrieval, evaluation and AI safety.<br><b>Systems:</b> distributed systems, database internals and query processing, backend and platform engineering, concurrency, observability and cloud infrastructure.</dd>
       </dl>
     </section>
 
@@ -131,18 +127,24 @@
       <article class="entry">
         <div class="logo"><img src="assets/logos/cisco.svg" alt="Cisco logo" loading="lazy"></div>
         <div class="body">
-          <div class="row"><h3>Cisco</h3><span class="when">Aug 2022 to Jul 2025</span></div>
-          <p class="role">Software Engineer II, Webex Cloud Platforms <span class="muted">&middot; Jan 2024 to Jul 2025</span></p>
-          <ul>
-            <li>Architected an <b>LLM log intelligence platform</b> (Spring Boot, Ollama) that classifies and diagnoses 100K daily logs. Mean time to repair dropped <b>40%</b>.</li>
-            <li>Led <b>5 engineers</b> on a CI/CD security pipeline (Jenkins, Corona, SOLIS). Vulnerability detection went from <b>2 days to 15 minutes</b>.</li>
-            <li>Deployed AppDynamics observability with custom instrumentation and distributed tracing.</li>
-          </ul>
-          <p class="role">Software Engineer <span class="muted">&middot; Aug 2022 to Jan 2024</span></p>
-          <ul>
-            <li>Built a multi cloud orchestration system for <b>48K+ Linux and Windows VMs</b> with Java microservices and Ansible.</li>
-            <li>Migrated legacy STAF tests to a parallel Python framework. Pass rate went from <b>62% to 95%</b>.</li>
-          </ul>
+          <div class="row"><h3>Cisco <span class="muted">&middot; Webex Cloud Platforms</span></h3><span class="when">Aug 2022 to Jul 2025 &middot; 3 yrs</span></div>
+          <div class="ladder">
+            <div class="step">
+              <div class="step-head"><span class="step-role">Software Engineer II</span><span class="badge">Promoted</span><span class="when">Jan 2024 to Jul 2025</span></div>
+              <ul>
+                <li>Architected an <b>LLM log intelligence platform</b> (Spring Boot, Ollama) that classifies and diagnoses 100K daily logs. Mean time to repair dropped <b>40%</b>.</li>
+                <li>Led <b>5 engineers</b> on a CI/CD security pipeline (Jenkins, Corona, SOLIS). Vulnerability detection went from <b>2 days to 15 minutes</b>.</li>
+                <li>Deployed AppDynamics observability with custom instrumentation and distributed tracing.</li>
+              </ul>
+            </div>
+            <div class="step">
+              <div class="step-head"><span class="step-role">Software Engineer</span><span class="when">Aug 2022 to Jan 2024</span></div>
+              <ul>
+                <li>Built a multi cloud orchestration system for <b>48K+ Linux and Windows VMs</b> with Java microservices and Ansible.</li>
+                <li>Migrated legacy STAF tests to a parallel Python framework. Pass rate went from <b>62% to 95%</b>.</li>
+              </ul>
+            </div>
+          </div>
           <p class="award">Spotlight Award, Q1 2023, for software quality and teamwork</p>
           <p class="tags">Java &middot; Spring Boot &middot; Python &middot; Ansible &middot; Jenkins &middot; Docker</p>
         </div>
@@ -203,7 +205,7 @@
             <dt>Data and Stats</dt>
             <dd>Probability and Statistical Inference &middot; Data Analysis and Visualization</dd>
           </dl>
-          <p class="note"><b>Graduate Teaching Assistant</b>, COMS 6998: LLM Based Generative AI, under Prof. Parijat Dube and Prof. Chen Wang. I run coursework and evaluations for 100+ students.</p>
+          <div class="highlight"><b>Graduate Teaching Assistant</b><span>COMS 6998: LLM Based Generative AI, under Prof. Parijat Dube and Prof. Chen Wang. Coursework and evaluations for 100+ students.</span></div>
         </div>
       </article>
 
@@ -212,6 +214,7 @@
         <div class="body">
           <div class="row"><h3>IIT Guwahati</h3><span class="when">2018 to 2022</span></div>
           <p class="role">B.Tech, Engineering, minor in Mathematics <span class="muted">&middot; CGPA 8.63 / 10</span></p>
+          <div class="highlight"><b>Institute Merit Scholar</b><span>Awarded for top department rank, two years running (2020 to 2022)</span></div>
           <dl class="coursework">
             <dt>Math</dt>
             <dd>Mathematical Optimization with Applications in ML &middot; Advanced Linear Algebra &middot; Multivariable Calculus and Differential Equations &middot; Numerical Methods in Engineering &middot; Stochastic Methods in Hydrology</dd>
@@ -220,15 +223,10 @@
             <dt>Other</dt>
             <dd>Economic Theory: An Introduction</dd>
           </dl>
-          <p class="note"><b>Institute Merit Scholar</b> for two years running. <b>Research Intern, Applied ML</b>: flood mapping from Sentinel-1 radar with a Random Forest classifier, 92% accurate across 150+ settlements.</p>
+          <div class="highlight plain"><b>Research Intern, Applied ML</b> <span class="when">Oct 2021 to Apr 2022</span><span>Flood mapping from Sentinel-1 satellite radar on Google Earth Engine. Random Forest classifier, 92% accurate across 150+ settlements.</span></div>
         </div>
       </article>
 
-      <div class="scores">
-        <div><b>170 / 170</b><span>GRE Quant (327 overall)</span></div>
-        <div><b>Top 1%</b><span>JEE Advanced 2018</span></div>
-        <div><b>AIR 647</b><span>KVPY Fellowship</span></div>
-      </div>
     </section>
 
     <!-- 04 PROJECTS -->
@@ -265,26 +263,30 @@
       </div>
     </section>
 
-    <!-- 05 CAPABILITIES -->
-    <section id="capabilities">
-      <header class="sec-head"><i>05</i><h2>Capabilities</h2></header>
+    <!-- 05 SKILLS -->
+    <section id="skills">
+      <header class="sec-head"><i>05</i><h2>Skills</h2></header>
       <dl class="skills">
-        <dt>Agent systems</dt>
-        <dd>LLM agents, tool calling, MCP, RAG, context engineering, guardrails, agent evaluation (DeepEval), LangGraph, AutoGen</dd>
-        <dt>Databases</dt>
-        <dd>Query rewriting, schema linking, DuckDB internals, PostgreSQL internals, pgvector, vector search, Databricks, Redis, Kafka</dd>
-        <dt>Models</dt>
-        <dd>PyTorch, HuggingFace, transformer pretraining, LoRA, RLHF, Ollama, Qwen, scikit-learn</dd>
-        <dt>Engineering</dt>
-        <dd>Python, Java, C++, SQL, FastAPI, Spring Boot, distributed systems, concurrency, design patterns</dd>
-        <dt>Infra</dt>
-        <dd>Docker, Kubernetes, AWS, Azure, GCP, Jenkins, GitHub Actions, AppDynamics, Splunk</dd>
+        <dt>Production AI</dt>
+        <dd>Text to SQL agents, agent evaluation and observability (DeepEval, tracing, latency and token tracking), LLM guardrails, RAG, tool calling, MCP, context engineering, multi agent orchestration (LangGraph, AutoGen), streaming agent UIs, local LLM serving (Ollama), Claude API, AWS Bedrock</dd>
+        <dt>Models and ML</dt>
+        <dd>PyTorch, HuggingFace, transformer pretraining, SFT, RLHF, LoRA, Qwen, Sentence Transformers, scikit-learn, XGBoost, pandas, NumPy</dd>
+        <dt>Data and DBs</dt>
+        <dd>SQL, query rewriting (sqlglot), schema linking, DuckDB internals, PostgreSQL internals, pgvector, vector databases, Databricks, MongoDB, Redis, Kafka, Airflow, async stream processing</dd>
+        <dt>Backend</dt>
+        <dd>Python, Java, C++, C, FastAPI, Spring Boot, Django, Celery, REST APIs, distributed systems, multithreading, low level design, design patterns, fault tolerant systems</dd>
+        <dt>Cloud and Ops</dt>
+        <dd>Docker, Kubernetes (AKS), AWS, Azure, GCP, Jenkins, GitHub Actions, Ansible, Linux, shell scripting, AppDynamics, Splunk, test automation (JUnit, Mockito)</dd>
       </dl>
     </section>
-
-    <!-- 06 HONORS -->
-    <section id="honors">
-      <header class="sec-head"><i>06</i><h2>Honors</h2></header>
+    <!-- 06 ACHIEVEMENTS -->
+    <section id="achievements">
+      <header class="sec-head"><i>06</i><h2>Achievements</h2></header>
+      <div class="scores">
+        <div><b>170 / 170</b><span>GRE Quant (327 overall)</span></div>
+        <div><b>Top 1%</b><span>JEE Advanced 2018</span></div>
+        <div><b>AIR 647</b><span>KVPY Fellowship</span></div>
+      </div>
       <ul class="honors">
         <li><b>LeetCode Knight</b><span>Max rating 1863, peak global rank 407</span></li>
         <li><b>IRIS National Finalist</b><span>Intel and DST, Government of India, 2014</span></li>

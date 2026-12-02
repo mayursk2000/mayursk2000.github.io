@@ -220,6 +220,45 @@ a.proj { color: inherit; }
 .proj h3 a:hover { color: var(--accent); }
 a.go { align-self: flex-start; }
 
+/* sidebar headline + socials */
+.headline { font-size: 1.12rem; line-height: 1.45; font-weight: 600; color: var(--fg); margin: 4px 0 10px; letter-spacing: -0.01em; }
+.socials { list-style: none; padding: 0; margin: 0 0 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.socials a {
+  width: 40px; height: 40px; display: grid; place-items: center;
+  border: 1px solid var(--line); color: var(--fg-2); background: var(--surface);
+  transition: color .2s var(--ease), border-color .2s var(--ease), transform .2s var(--ease);
+}
+.socials a:hover { color: var(--accent); border-color: var(--accent); transform: translateY(-1px); text-decoration: none; }
+.socials .loc { display: flex; align-items: center; gap: 5px; font-size: 0.84rem; color: var(--muted); margin-left: 6px; }
+
+/* promotion ladder */
+.ladder { position: relative; margin: 12px 0 10px; padding-left: 22px; border-left: 2px solid var(--line); }
+.step { position: relative; padding-bottom: 6px; }
+.step::before {
+  content: ""; position: absolute; left: -29px; top: 7px; width: 12px; height: 12px;
+  border-radius: 50%; background: var(--bg); border: 2px solid var(--muted);
+}
+.step:first-child::before { background: var(--accent); border-color: var(--accent); }
+.step-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+.step-role { font-weight: 600; color: var(--fg); }
+.step-head .when { margin-left: auto; }
+.badge {
+  font: 600 0.66rem/1 var(--mono); text-transform: uppercase; letter-spacing: 0.05em;
+  padding: 4px 7px; background: var(--accent-wash); color: var(--accent); border: 1px solid var(--accent);
+}
+
+/* highlight callouts */
+.highlight {
+  display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 10px;
+  border-left: 3px solid var(--accent); background: var(--accent-wash);
+  padding: 10px 14px; margin: 10px 0;
+}
+.highlight b { color: var(--fg); }
+.highlight > span:not(.when) { flex-basis: 100%; font-size: 0.9rem; color: var(--fg-2); }
+.highlight.plain { background: transparent; border-left-color: var(--line-strong); }
+.highlight .when { margin-left: auto; }
+#achievements .scores { margin: 16px 0 6px; }
+
 /* RESPONSIVE */
 @media (max-width: 1024px) {
   .layout { grid-template-columns: 290px 1fr; }
