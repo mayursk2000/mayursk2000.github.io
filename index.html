@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mayur Kulkarni | AI Engineer, LLM Agents and Database Systems</title>
+  <meta name="description" content="Mayur Kulkarni is an AI engineer and researcher at Columbia University building reliable LLM agents, Text to SQL systems and data infrastructure. Former Adobe AI Engineer Intern and Cisco Software Engineer II. Published at VLDB 2026 and EMNLP 2026.">
+  <meta name="keywords" content="Mayur Kulkarni, AI Engineer, LLM Agents, Text to SQL, Agent Safety, Database Systems, Forward Deployed Engineer, Columbia University, IIT Guwahati, Adobe, Cisco, VLDB, EMNLP">
+  <meta name="author" content="Mayur Kulkarni">
+  <link rel="canonical" href="https://mayursk2000.github.io/">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Mayur Kulkarni | AI Engineer">
+  <meta property="og:description" content="I build LLM agents that are safe, measurable and ready for production. Columbia MSDS, ex Adobe and Cisco, published at VLDB and EMNLP.">
+  <meta property="og:url" content="https://mayursk2000.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Mayur Kulkarni | AI Engineer">
+  <meta name="twitter:description" content="LLM agents, Text to SQL, agent safety and data systems.">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mayur Kulkarni",
+    "url": "https://mayursk2000.github.io/",
+    "jobTitle": "AI Engineer",
+    "email": "mailto:mayur.kulkarni@columbia.edu",
+    "alumniOf": [
+      {"@type": "CollegeOrUniversity", "name": "Columbia University"},
+      {"@type": "CollegeOrUniversity", "name": "Indian Institute of Technology Guwahati"}
+    ],
+    "knowsAbout": ["LLM Agents", "Text to SQL", "Agent Safety", "Database Systems", "Distributed Systems", "Retrieval Augmented Generation"],
+    "sameAs": [
+      "https://www.linkedin.com/in/kulkarni-mayur",
+      "https://github.com/mayursk2000"
+    ]
+  }
+  </script>
+  <script>
+    (function () {
+      var saved = localStorage.getItem('theme');
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (dark) document.documentElement.setAttribute('data-theme', 'dark');
+    })();
+  </script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">Mayur Kulkarni</a>
+    <nav>
+      <a href="#about">about</a>
+      <a href="#news">news</a>
+      <a href="#publications">publications</a>
+      <a href="#experience">experience</a>
+      <a href="#projects">projects</a>
+      <a href="#skills">skills</a>
+      <a href="#honors">honors</a>
+      <button id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></g></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="container">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Mayur <span class="accent">Kulkarni</span></h1>
+      <p class="affil">
+        MS Data Science @ <a href="https://www.columbia.edu" target="_blank" rel="noopener">Columbia University</a> &middot;
+        Researcher @ Columbia DAPLab &middot;
+        Ex AI Engineer @ Adobe &middot; Ex SWE II @ Cisco &middot; IIT Guwahati
+      </p>
+      <p class="tagline mono">build &rarr; measure &rarr; make it reliable</p>
+      <p class="meta">New York, NY &middot; <a href="mailto:mayur.kulkarni@columbia.edu">mayur.kulkarni@columbia.edu</a></p>
+      <div class="links">
+        <a class="btn" href="https://www.linkedin.com/in/kulkarni-mayur" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/mayursk2000" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="mailto:mayur.kulkarni@columbia.edu">Email</a>
+        <!-- To add your resume: put the PDF in this folder as resume.pdf and uncomment the next line -->
+        <!-- <a class="btn btn-primary" href="resume.pdf" target="_blank" rel="noopener">Resume</a> -->
+      </div>
+    </div>
+    <div class="avatar" aria-hidden="true">
+      <!-- To use a photo: add photo.jpg to this folder and replace the span below with <img src="photo.jpg" alt="Mayur Kulkarni"> -->
+      <span>MK</span>
+    </div>
+  </section>
+
+  <!-- NUMBERS -->
+  <section class="stats" aria-label="Highlights in numbers">
+    <div class="stat"><b>2</b><span>papers at VLDB 2026 and EMNLP 2026</span></div>
+    <div class="stat"><b>67%</b><span>lower attack success on LLM agents</span></div>
+    <div class="stat"><b>~5B</b><span>people sliced by my Text to SQL agent at Adobe</span></div>
+    <div class="stat"><b>100K+</b><span>production logs analyzed daily at Cisco</span></div>
+    <div class="stat"><b>48K</b><span>nodes automated by the orchestration platform</span></div>
+    <div class="stat"><b>1863</b><span>LeetCode Knight, peak global rank 407</span></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      Hi, I'm Mayur. I build AI systems that people can actually trust in production. Most of my work sits where
+      <strong>LLM agents</strong>, <strong>databases</strong> and <strong>solid software engineering</strong> meet:
+      agents that write SQL over huge business datasets, guardrails that stop agents from doing unsafe things,
+      and the evaluation tooling that tells you whether any of it is working.
+    </p>
+    <p>
+      Right now I'm doing my MS in Data Science at <strong>Columbia University</strong> (GPA 3.83/4) and doing research at the
+      <strong>Data Agents Process Lab (DAPLab)</strong>. My research treats an LLM agent's harness like a database:
+      tool inputs and outputs become tables, so we can track where data flows and enforce policies at runtime.
+      That line of work led to papers at <strong>VLDB 2026</strong> and <strong>EMNLP 2026</strong>, and cut attack success
+      on agents by up to 67% across four benchmarks and five frontier models. I'm also a Graduate Teaching Assistant
+      for COMS 6998: LLM Based Generative AI.
+    </p>
+
+    <h3>Professional background</h3>
+    <p>
+      This summer I was an <strong>AI Engineer Intern at Adobe</strong> on the AI Strategy &amp; Innovation team. I sat with
+      the Growth Marketing and Insights teams, turned what they needed into a production Text to SQL agent over
+      roughly 5 billion people worth of market data, and built the evaluation framework used to test agents
+      before rollout. The work got CMO level visibility.
+    </p>
+    <p>
+      Before Columbia I spent three years as a <strong>Software Engineer at Cisco</strong> on the Webex Cloud Platforms team.
+      I built an LLM powered log analysis service that cut incident resolution time by 40%, led five engineers on a
+      security pipeline that took vulnerability analysis from 2 days to 15 minutes, and worked on an orchestration
+      platform managing up to 48,000 nodes. I did my undergrad at <strong>IIT Guwahati</strong> as an Institute Merit Scholar.
+    </p>
+
+    <h3>Roles I'm a great fit for</h3>
+    <div class="fit-grid">
+      <div class="fit">
+        <h4>AI Engineering</h4>
+        <p>Shipped agents to production at Adobe. Comfortable with tool calling, RAG, MCP, LangGraph, evaluation and observability, plus training models from scratch.</p>
+      </div>
+      <div class="fit">
+        <h4>Runtime and Database Systems</h4>
+        <p>Research on agent runtimes modeled as relational databases. SQL rewriting with sqlglot, schema linking, PostgreSQL internals, query planning ideas applied to agents.</p>
+      </div>
+      <div class="fit">
+        <h4>Forward Deployed Engineering</h4>
+        <p>Embedded with analysts, PMMs and executives at Adobe to turn business questions into a working product. Three years of shipping and supporting enterprise software at Cisco.</p>
+      </div>
+      <div class="fit">
+        <h4>Research Engineering</h4>
+        <p>Two peer reviewed papers in agent safety. Strong benchmarking habits on BIRD, SPIDER and agent safety suites, with results that beat nine state of the art defenses.</p>
+      </div>
+    </div>
+
+    <h3>What's next</h3>
+    <p>
+      I graduate in <strong>January 2027</strong> and I'm looking for full time roles in AI engineering, agent infrastructure,
+      database and runtime systems, or forward deployed engineering. If you're building something in that space,
+      I'd love to talk. <a href="mailto:mayur.kulkarni@columbia.edu">Drop me an email</a>.
+    </p>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <h2>News</h2>
+    <table class="news">
+      <tr><td class="date">Sep 2026</td><td>Started as a Graduate Teaching Assistant for COMS 6998: LLM Based Generative AI at Columbia, under Prof. Parijat Dube and Prof. Chen Wang.</td></tr>
+      <tr><td class="date">Sep 2026</td><td>Wrapped up my internship at Adobe after shipping an agentic Text to SQL system on Adobe OneAI.</td></tr>
+      <tr><td class="date">2026</td><td><strong>Environment Steering</strong> accepted at <strong>EMNLP 2026</strong>.</td></tr>
+      <tr><td class="date">2026</td><td><strong>Deterministic Data Flow Control</strong> accepted at <strong>VLDB 2026</strong>.</td></tr>
+      <tr><td class="date">Jun 2026</td><td>Joined Adobe's AI Strategy &amp; Innovation team in San Jose as an AI Engineer Intern.</td></tr>
+      <tr><td class="date">May 2026</td><td>Presented our graph based schema linking work for Text to SQL at <strong>Northeast AI Agents Day</strong>, hosted at Jane Street NYC.</td></tr>
+      <tr><td class="date">Jan 2026</td><td>Joined Columbia's Data Agents Process Lab (DAPLab) as a Graduate AI Researcher.</td></tr>
+      <tr><td class="date">Aug 2025</td><td>Moved to New York to start my MS in Data Science at Columbia.</td></tr>
+    </table>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section id="publications">
+    <h2>Selected Publications</h2>
+    <ol class="pubs">
+      <li>
+        <span class="venue">VLDB 2026</span>
+        <div>
+          <p class="pub-title">Deterministic Data Flow Control Improves Agent Utility and Reduces Safety Violations</p>
+          <p class="pub-desc">We model the LLM agent harness as a relational database, with every tool input and output stored as a table. That makes it possible to track exactly how data moves through an agent and enforce runtime policies deterministically, instead of hoping the model behaves. Reduced attack success by up to 67% across 4 safety benchmarks while beating 9 state of the art defenses.</p>
+          <p class="pub-tags"><span>agent safety</span><span>data provenance</span><span>runtime policy</span></p>
+        </div>
+      </li>
+      <li>
+        <span class="venue">EMNLP 2026</span>
+        <div>
+          <p class="pub-title">Environment Steering: Using Data Flow Control to Improve Agent Utility and Safety</p>
+          <p class="pub-desc">A guardrail layer that checks each tool call before it runs, blocks unsafe actions and nudges the agent to correct itself with constraint aware retries. The result is a safer agent that still finishes its task. Evaluated across 4 benchmarks and 5 frontier models.</p>
+          <p class="pub-tags"><span>LLM guardrails</span><span>tool calling</span><span>self correction</span></p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="job">
+      <div class="logo">A</div>
+      <div class="job-body">
+        <div class="job-head">
+          <h3>Adobe <span class="muted">&middot; AI Strategy &amp; Innovation</span></h3>
+          <span class="when">Jun 2026 to Sep 2026 &middot; San Jose, CA</span>
+        </div>
+        <p class="role">AI Engineer Intern</p>
+        <ul>
+          <li>Shipped an end to end <strong>agentic Text to SQL system</strong> on Adobe OneAI, working directly with analysts, PMMs and executives in Growth Marketing &amp; Insights. It gives self serve answers on market sizing, projections and comparisons across <strong>~5B user base estimates</strong>, streams responses, and can update the analytics React UI in context. Earned CMO level visibility.</li>
+          <li>Built a reusable Python <strong>evaluation and observability framework</strong> for single and multi turn agents. It measures retrieval precision and recall, SQL accuracy and rubric based LLM grading of citations and answer quality, and traces tool calls, routing, failures, latency and tokens to catch regressions before rollout.</li>
+          <li>Contributed to <strong>Project Neuron</strong>, an agentic context graph platform that turns 30 days of communication across 4 enterprise sources into a daily synced knowledge graph. Piloted it with users before a team wide rollout.</li>
+        </ul>
+        <p class="stack">FastAPI &middot; pgvector &middot; Databricks &middot; Azure Kubernetes &middot; React &middot; Python</p>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="logo">D</div>
+      <div class="job-body">
+        <div class="job-head">
+          <h3>Columbia University <span class="muted">&middot; Data Agents Process Lab</span></h3>
+          <span class="when">Jan 2026 to present &middot; New York, NY</span>
+        </div>
+        <p class="role">Graduate AI Researcher</p>
+        <ul>
+          <li>Co-authored the <strong>VLDB 2026</strong> paper on deterministic data flow control for LLM agents, cutting attack success by up to <strong>67%</strong> across 4 safety benchmarks and outperforming 9 state of the art defenses.</li>
+          <li>Co-authored the <strong>EMNLP 2026</strong> paper on Environment Steering, which uses provenance aware runtime enforcement and constraint aware retries to make agents safer without hurting task success.</li>
+          <li>Built deterministic, graph based <strong>schema linking for Text to SQL</strong>, improving BIRD join accuracy by <strong>8.1%</strong> and SPIDER execution accuracy by <strong>2.2%</strong>. Presented at Northeast AI Agents Day at Jane Street.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="logo">C</div>
+      <div class="job-body">
+        <div class="job-head">
+          <h3>Columbia University <span class="muted">&middot; Department of Computer Science</span></h3>
+          <span class="when">Sep 2026 to present &middot; New York, NY</span>
+        </div>
+        <p class="role">Graduate Teaching Assistant, COMS 6998: LLM Based Generative AI</p>
+        <ul>
+          <li>Lead instructional content, coursework and evaluations for 100+ graduate students under Prof. Parijat Dube and Prof. Chen Wang.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="logo">C</div>
+      <div class="job-body">
+        <div class="job-head">
+          <h3>Cisco <span class="muted">&middot; Webex Cloud Platforms</span></h3>
+          <span class="when">Aug 2022 to Jul 2025 &middot; Bangalore, India</span>
+        </div>
+        <p class="role">Software Engineer II <span class="muted">(Jan 2024 to Jul 2025)</span></p>
+        <ul>
+          <li>Built an <strong>AI powered log intelligence service</strong> with Java, Spring Boot and a locally hosted LLM (Ollama) that classifies, summarizes and correlates <strong>100K+ daily logs</strong> to find likely root causes. Cut incident resolution time by <strong>40%</strong>.</li>
+          <li>Led a team of <strong>5 engineers</strong> to build an automated security pipeline on Jenkins with Cisco Corona and SOLIS scans for artifact and dependency vulnerabilities plus Bill of Materials reporting. Analysis time went from <strong>2 days to 15 minutes</strong>.</li>
+          <li>Rolled out enterprise observability with AppDynamics, including custom instrumentation, distributed tracing and automated agent deployment for real time performance analytics.</li>
+        </ul>
+        <p class="role">Software Engineer I <span class="muted">(Aug 2022 to Jan 2024)</span></p>
+        <ul>
+          <li>Built features for a cloud orchestration platform (Java CLI, REST control plane, Dockerized Ansible workers) that automates provisioning, deployment and configuration for up to <strong>48,000 Linux and Windows nodes</strong>.</li>
+          <li>Migrated a legacy STAF test framework to Python with parallel execution across distributed CentOS and Windows clusters, raising the test pass rate from <strong>62% to 95%</strong> and removing a CI/CD bottleneck.</li>
+          <li>Redesigned SQL Server schemas and added Java validation to database upgrade tooling, blocking unsupported configurations and raising deployment success.</li>
+        </ul>
+        <p class="stack">Java &middot; Spring Boot &middot; Python &middot; Ollama &middot; Ansible &middot; Docker &middot; Jenkins &middot; AppDynamics &middot; SQL Server</p>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="logo">I</div>
+      <div class="job-body">
+        <div class="job-head">
+          <h3>IIT Guwahati</h3>
+          <span class="when">Oct 2021 to Apr 2022 &middot; Guwahati, India</span>
+        </div>
+        <p class="role">Research Intern, Applied ML</p>
+        <ul>
+          <li>Mapped 3,756 hectares of flood inundation in Assam from Sentinel-1 SAR data on Google Earth Engine, and trained a Random Forest on DEM and SAR features that classified flood prone zones across 150+ settlements with <strong>92% accuracy</strong>.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Selected Projects</h2>
+    <div class="cards">
+      <article class="card">
+        <p class="card-kicker">Text to SQL &middot; Apr to May 2026</p>
+        <h3>Deterministic Schema Linking &amp; Graph Based Query Synthesis</h3>
+        <p>Enterprise databases have hundreds of tables, and LLMs get lost picking the right joins. This pipeline finds the relevant schema first using foreign key graph pruning, hybrid retrieval with reciprocal rank fusion and query rewriting, then lets Qwen 32B write the SQL.</p>
+        <ul class="results">
+          <li><b>74.4%</b> join accuracy</li>
+          <li><b>+8.1%</b> BIRD join accuracy</li>
+          <li><b>+2.2%</b> SPIDER execution accuracy</li>
+        </ul>
+        <p class="card-foot">Presented at Northeast AI Agents Day, Jane Street NYC</p>
+      </article>
+
+      <article class="card">
+        <p class="card-kicker">Privacy &middot; Jun 2026</p>
+        <h3>SafeCoarsen: Privacy First Analytics for LLM Agents</h3>
+        <p>When an agent writes SQL, it can accidentally return groups small enough to identify a person. SafeCoarsen is a Python and sqlglot guardrail that rewrites the generated query, merging unsafe groups so results stay useful but private.</p>
+        <ul class="results">
+          <li><b>537 / 537</b> privacy violations repaired</li>
+          <li><b>47 ms</b> median rewrite latency</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <p class="card-kicker">Model training &middot; Oct 2025</p>
+        <h3>TinyGPT: Pretraining and RLHF from Scratch</h3>
+        <p>A 60M parameter GPT-2 style transformer written and trained from scratch in PyTorch, then aligned with the full RLHF recipe: supervised fine tuning, a reward model and REINFORCE over 50K+ preference pairs.</p>
+        <ul class="results">
+          <li><b>32%</b> lower perplexity</li>
+          <li><b>27%</b> better VADER sentiment after alignment</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <p class="card-kicker">Production AI &middot; Cisco</p>
+        <h3>LLM Log Intelligence Platform</h3>
+        <p>A locally hosted LLM service that reads production logs, groups related failures and explains the likely root cause in plain language, so on call engineers stop grepping and start fixing.</p>
+        <ul class="results">
+          <li><b>100K+</b> logs per day</li>
+          <li><b>40%</b> faster incident resolution</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Tech Stack</h2>
+    <div class="skill-group">
+      <h4>AI and ML</h4>
+      <div class="chips">
+        <span>LLM Agents</span><span>Tool Calling</span><span>MCP</span><span>RAG</span><span>Context Engineering</span><span>LLM Guardrails</span><span>Agent Evaluation (DeepEval)</span><span>LangGraph</span><span>Transformers</span><span>PyTorch</span><span>HuggingFace</span><span>LoRA</span><span>RLHF</span><span>Ollama</span><span>scikit-learn</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h4>Data and Databases</h4>
+      <div class="chips">
+        <span>SQL</span><span>PostgreSQL internals</span><span>pgvector</span><span>Vector Search</span><span>sqlglot</span><span>Databricks</span><span>DuckDB</span><span>Redis</span><span>Kafka</span><span>Airflow</span><span>SQL Server</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h4>Languages and Backend</h4>
+      <div class="chips">
+        <span>Python</span><span>Java</span><span>SQL</span><span>FastAPI</span><span>Spring Boot</span><span>REST APIs</span><span>Distributed Systems</span><span>Concurrency</span><span>Design Patterns</span><span>React</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h4>Cloud, DevOps and Observability</h4>
+      <div class="chips">
+        <span>Docker</span><span>Kubernetes</span><span>Azure AKS</span><span>AWS</span><span>GCP</span><span>CI/CD</span><span>Jenkins</span><span>GitHub Actions</span><span>Ansible</span><span>AppDynamics</span><span>Splunk</span><span>Git</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="edu">
+      <div class="edu-head">
+        <h3>Columbia University, New York</h3>
+        <span class="when">Aug 2025 to Jan 2027</span>
+      </div>
+      <p>MS in Data Science &middot; <strong>GPA 3.83 / 4</strong></p>
+      <div class="chips small">
+        <span>Database Systems</span><span>LLM Based Generative AI</span><span>Agentic AI</span><span>Scaling LLMs</span><span>Machine Learning</span><span>Algorithms</span>
+      </div>
+    </div>
+    <div class="edu">
+      <div class="edu-head">
+        <h3>Indian Institute of Technology (IIT) Guwahati</h3>
+        <span class="when">2018 to 2022</span>
+      </div>
+      <p>B.Tech in Engineering, minor in Mathematics &middot; <strong>CGPA 8.63 / 10</strong> &middot; Institute Merit Scholar</p>
+      <p class="muted small-text">Maintenance Secretary for a 500 resident hostel: managed a INR 2,00,000 budget, coordinated contractors and built a digital booking system for cleaning and waste management.</p>
+    </div>
+  </section>
+
+  <!-- HONORS -->
+  <section id="honors">
+    <h2>Honors and Achievements</h2>
+    <ul class="honors">
+      <li><b>Published at VLDB 2026 and EMNLP 2026</b>, two of the top venues in databases and NLP.</li>
+      <li><b>Presented</b> at Northeast AI Agents Day, hosted at Jane Street NYC.</li>
+      <li><b>LeetCode Knight</b>, max contest rating 1863 with a peak global rank of 407.</li>
+      <li><b>KVPY Fellow</b> (Kishore Vaigyanik Protsahan Yojana), a national science fellowship from the Government of India.</li>
+      <li><b>NTSE Scholar</b> (National Talent Search Examination), one of India's most competitive school level scholarships.</li>
+      <li><b>INSPIRE Scholarship</b> for Higher Education, Department of Science and Technology, India.</li>
+      <li><b>Institute Merit Scholarship</b>, IIT Guwahati.</li>
+      <li><b>Graduate Teaching Assistant</b> for a 100+ student graduate course on LLM based Generative AI at Columbia.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-links">
+      <a href="mailto:mayur.kulkarni@columbia.edu">Email</a>
+      <a href="https://github.com/mayursk2000" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/kulkarni-mayur" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p class="mono muted">Turning capable models into reliable systems.</p>
+    <p class="muted small-text">&copy; <span id="year">2026</span> Mayur Kulkarni &middot; Hosted on GitHub Pages</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
