@@ -203,6 +203,23 @@ a.proj { color: inherit; }
 .scores b { font: 600 1.15rem var(--mono); color: var(--accent); }
 .scores span { font-size: 0.82rem; color: var(--muted); }
 
+/* about */
+.lede { font-size: 1.12rem; line-height: 1.55; margin: 18px 0 14px; color: var(--fg); max-width: 60ch; }
+.about { display: grid; grid-template-columns: 110px 1fr; margin: 0; }
+.about dt, .about dd { margin: 0; padding: 11px 0; border-top: 1px solid var(--line); }
+.about dt { font: 500 0.74rem var(--mono); text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); padding-top: 14px; }
+.about dd { color: var(--fg-2); }
+
+/* coursework */
+.coursework { display: grid; grid-template-columns: 150px 1fr; column-gap: 8px; margin: 6px 0 10px; font-size: 0.86rem; }
+.coursework dt, .coursework dd { margin: 0; padding: 5px 0; border-top: 1px dashed var(--line); }
+.coursework dt { font: 500 0.7rem var(--mono); text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); padding-top: 8px; }
+.coursework dd { color: var(--fg-2); }
+
+.proj h3 a { color: var(--fg); }
+.proj h3 a:hover { color: var(--accent); }
+a.go { align-self: flex-start; }
+
 /* RESPONSIVE */
 @media (max-width: 1024px) {
   .layout { grid-template-columns: 290px 1fr; }
@@ -226,6 +243,8 @@ a.proj { color: inherit; }
   .skills { grid-template-columns: 1fr; }
   .skills dt { border-bottom: none; padding-bottom: 0; }
   .honors { grid-template-columns: 1fr; }
+  .about, .coursework { grid-template-columns: 1fr; }
+  .about dd, .coursework dd { border-top: none; padding-top: 0; }
   .scores { grid-template-columns: 1fr; }
   .scores div { border-right: none; border-bottom: 1px solid var(--line); }
   .story::before { left: 21px; }
