@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mayur Kulkarni | AI Engineer, LLM Agents and Database Systems</title>
-  <meta name="description" content="Mayur Kulkarni: AI engineer building production LLM agents, Text to SQL and agent safety systems. AI Engineer Intern at Adobe, former Software Engineer II at Cisco, Columbia MS Data Science and AI, IIT Guwahati. Published at EMNLP 2026 and VLDB 2026.">
+  <meta name="description" content="Mayur Kulkarni: AI engineer at Columbia DAPLab building production LLM agents and Text to SQL. Ex Adobe, ex Cisco SWE II, IIT Guwahati. EMNLP and VLDB 2026.">
   <meta name="author" content="Mayur Kulkarni">
   <link rel="canonical" href="https://mayursk2000.github.io/">
 
@@ -28,17 +28,83 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Mayur Kulkarni",
-    "url": "https://mayursk2000.github.io/",
-    "image": "https://mayursk2000.github.io/assets/photo.jpg",
-    "jobTitle": "AI Engineer",
-    "alumniOf": [
-      {"@type": "CollegeOrUniversity", "name": "Columbia University"},
-      {"@type": "CollegeOrUniversity", "name": "Indian Institute of Technology Guwahati"}
-    ],
-    "knowsAbout": ["LLM Agents", "Text to SQL", "Agent Safety", "Database Systems", "Distributed Systems"],
-    "sameAs": ["https://www.linkedin.com/in/kulkarni-mayur", "https://github.com/mayursk2000"]
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://mayursk2000.github.io/#page",
+        "url": "https://mayursk2000.github.io/",
+        "name": "Mayur Kulkarni | AI Engineer, LLM Agents and Database Systems",
+        "dateModified": "2026-12-02",
+        "mainEntity": { "@id": "https://mayursk2000.github.io/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://mayursk2000.github.io/#person",
+        "name": "Mayur Kulkarni",
+        "url": "https://mayursk2000.github.io/",
+        "image": "https://mayursk2000.github.io/assets/photo.jpg",
+        "email": "mailto:mayur.kulkarni@columbia.edu",
+        "jobTitle": "AI Engineer",
+        "description": "AI engineer building production LLM agents, Text to SQL and agent safety systems. MS Data Science and AI at Columbia University, researcher at Columbia DAPLab, former AI Engineer Intern at Adobe and Software Engineer II at Cisco.",
+        "homeLocation": { "@type": "Place", "name": "New York, NY" },
+        "affiliation": [
+          {
+            "@type": "ResearchOrganization",
+            "name": "Data, Agents, and Processes Lab (DAPLab)",
+            "url": "https://daplab.cs.columbia.edu/",
+            "parentOrganization": { "@id": "https://mayursk2000.github.io/#columbia" }
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "@id": "https://mayursk2000.github.io/#columbia",
+            "name": "Columbia University",
+            "url": "https://www.columbia.edu/",
+            "sameAs": "https://en.wikipedia.org/wiki/Columbia_University"
+          }
+        ],
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Indian Institute of Technology Guwahati",
+            "url": "https://www.iitg.ac.in/",
+            "sameAs": "https://en.wikipedia.org/wiki/IIT_Guwahati"
+          },
+          {
+            "@type": "Organization",
+            "name": "Adobe",
+            "url": "https://www.adobe.com/",
+            "sameAs": "https://en.wikipedia.org/wiki/Adobe_Inc."
+          },
+          {
+            "@type": "Organization",
+            "name": "Cisco",
+            "url": "https://www.cisco.com/",
+            "sameAs": "https://en.wikipedia.org/wiki/Cisco"
+          }
+        ],
+        "knowsAbout": ["LLM Agents", "Agent Safety", "Text to SQL", "Agent Evaluation", "Database Systems", "Query Rewriting", "Distributed Systems", "Retrieval Augmented Generation"],
+        "sameAs": [
+          "https://www.linkedin.com/in/kulkarni-mayur",
+          "https://github.com/mayursk2000"
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Environment Steering: Using Data Flow Control to Improve Agent Utility and Safety",
+        "url": "https://openreview.net/forum?id=zr97LmuI1t",
+        "datePublished": "2026-09-08",
+        "isPartOf": { "@type": "PublicationEvent", "name": "EMNLP 2026" },
+        "author": { "@id": "https://mayursk2000.github.io/#person" }
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Deterministic Data Flow Control Improves Agent Utility and Reduces Safety Violations",
+        "url": "https://www.novasworkshop.org/accepted-papers",
+        "datePublished": "2026-07-23",
+        "isPartOf": { "@type": "PublicationEvent", "name": "VLDB 2026" },
+        "author": { "@id": "https://mayursk2000.github.io/#person" }
+      }
+    ]
   }
   </script>
   <script>
