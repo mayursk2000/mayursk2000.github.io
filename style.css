@@ -148,7 +148,7 @@ a.pub-title::after { content: " \2197"; color: var(--accent); font-weight: 400; 
 .pub-desc { margin: 0; color: var(--muted); font-size: 0.92rem; }
 
 /* projects: ruled 3-column grid */
-.projects { display: grid; grid-template-columns: repeat(3, 1fr); border-left: 1px solid var(--line); margin-top: 18px; }
+.projects { display: grid; grid-template-columns: repeat(2, 1fr); border-left: 1px solid var(--line); margin-top: 18px; }
 .proj {
   padding: 18px 18px 16px; border-right: 1px solid var(--line); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
   display: flex; flex-direction: column; background: var(--surface);
@@ -279,6 +279,11 @@ a.go { align-self: flex-start; }
 .ach-logo.txt { font: 700 0.62rem var(--mono); color: #18181b; letter-spacing: 0.02em; }
 .ach b { font: 600 1.1rem var(--mono); color: var(--accent); }
 .ach li > span:last-child { font-size: 0.8rem; color: var(--muted); line-height: 1.35; }
+
+.ach li.nologo { justify-content: flex-end; }
+.ach li.nologo b { margin-top: 50px; }
+a.plain-link { color: var(--fg); }
+a.plain-link:hover { color: var(--accent); }
 
 /* RESPONSIVE */
 @media (max-width: 1024px) {
