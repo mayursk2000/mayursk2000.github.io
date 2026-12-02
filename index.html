@@ -115,11 +115,9 @@
           <div class="row"><h3>Adobe</h3><span class="when">Jun 2026 to Sep 2026</span></div>
           <p class="role">AI Engineer Intern, AI Strategy &amp; Innovation <span class="muted">&middot; San Jose, CA</span></p>
           <ul>
-            <li>Shipped an agentic <b>Text to SQL</b> system on Adobe OneAI, embedded with analysts, PMMs and executives in Growth Marketing &amp; Insights. It answers market sizing and projection questions over <b>~5B user base estimates</b> and updates the analytics UI in context. Earned <b>CMO level visibility</b>.</li>
-            <li>Built OneAI's batch <b>evaluation and observability framework</b> for single and multi turn agents: generated SQL, retrieval, tool calls, routing, latency and quality, tracked before every rollout.</li>
-            <li>Contributed to <b>Project Neuron</b>, an agentic context graph that syncs 30 days of communication from 4 enterprise sources daily.</li>
+            <li>Embedded with Growth and Marketing stakeholders to translate business requirements into a production <b>Text to SQL agent</b> and platform extensions using FastAPI, pgvector, Databricks and Azure Kubernetes. Grounded in business context to enable population slicing across <b>~5B people</b>, with streamed responses and agent driven React UI updates.</li>
+            <li>Engineered a reusable Python <b>evaluation and observability framework</b> for single and multi turn agents, measuring retrieval precision and recall, SQL accuracy, and rubric based LLM assessments of citation support and response quality. Traced tool calls, failures, latency and token usage to catch regressions <b>before production rollout</b>.</li>
           </ul>
-          <p class="tags">FastAPI &middot; pgvector &middot; Databricks &middot; Azure Kubernetes &middot; React</p>
         </div>
       </article>
 
@@ -131,21 +129,20 @@
             <div class="step">
               <div class="step-head"><span class="step-role">Software Engineer II</span><span class="when">Jan 2024 to Jul 2025</span></div>
               <ul>
-                <li>Architected an <b>LLM log intelligence platform</b> (Spring Boot, Ollama) that classifies and diagnoses 100K daily logs. Mean time to repair dropped <b>40%</b>.</li>
-                <li>Led <b>5 engineers</b> on a CI/CD security pipeline (Jenkins, Corona, SOLIS). Vulnerability detection went from <b>2 days to 15 minutes</b>.</li>
-                <li>Deployed AppDynamics observability with custom instrumentation and distributed tracing.</li>
+                <li>Built an <b>AI powered log inference service</b> using Java, Spring Boot and a locally hosted LLM to correlate related failures across <b>100K+ daily logs</b> and identify likely root causes, reducing incident resolution time by <b>40%</b>.</li>
+                <li>Integrated enterprise observability for component nodes with AppDynamics, supporting distributed tracing and real time performance analytics.</li>
+                <li><b>Led a team of 5 engineers</b> to build an automated security pipeline integrating Cisco Corona and SOLIS scans for artifact and dependency vulnerability detection and Bill of Materials (BOM) reporting, reducing analysis time from <b>2 days to 15 minutes</b>.</li>
               </ul>
             </div>
             <div class="step">
-              <div class="step-head"><span class="step-role">Software Engineer</span><span class="when">Aug 2022 to Jan 2024</span></div>
+              <div class="step-head"><span class="step-role">Software Engineer I</span><span class="when">Aug 2022 to Jan 2024</span></div>
               <ul>
-                <li>Built a multi cloud orchestration system for <b>48K+ Linux and Windows VMs</b> with Java microservices and Ansible.</li>
-                <li>Migrated legacy STAF tests to a parallel Python framework. Pass rate went from <b>62% to 95%</b>.</li>
+                <li>Developed features for a <b>cloud orchestration platform</b>, integrating a Java CLI, REST based control plane and Dockerized Ansible workers to automate provisioning, deployment and configuration management for up to <b>48,000 nodes</b>.</li>
+                <li>Debugged and optimized a Python test automation framework running parallel API and regression tests across distributed CentOS and Windows cluster nodes, reducing flakiness and improving validation quality from <b>62% to 95%</b>.</li>
               </ul>
             </div>
           </div>
           <p class="award">Spotlight Award, Q1 2023, for software quality and teamwork</p>
-          <p class="tags">Java &middot; Spring Boot &middot; Python &middot; Ansible &middot; Jenkins &middot; Docker</p>
         </div>
       </article>
     </section>
@@ -223,32 +220,32 @@
     <section id="projects">
       <header class="sec-head"><i>04</i><h2>Projects</h2></header>
       <div class="projects">
-        <article class="proj">
-          <p class="kicker">Text to SQL &middot; Presented at Jane Street</p>
+        <article class="proj featured">
+          <p class="kicker"><span class="star">Featured</span> Text to SQL &middot; Apr to May 2026</p>
           <h3><a href="https://www.linkedin.com/in/kulkarni-mayur/overlay/Project/995848006/treasury/?profileId=ACoAACgGRRkBLuyeQvr8HUDaJLidkkbW9K9m_5A" target="_blank" rel="noopener">Jane Street x Deterministic Schema Linking &amp; Graph Based Query Synthesis</a></h3>
-          <p>Prunes huge enterprise schemas to the minimal join subgraph using foreign keys, retrieves with dense plus sparse search and RRF, then generates SQL with Qwen 32B. A rewriter rolls back bad queries. Presented at Northeast AI Agents Day, Jane Street NYC.</p>
-          <p class="nums"><b>74.4%</b> join accuracy &middot; <b>+8.1%</b> join, <b>+2.2%</b> execution on BIRD</p>
+          <p>A deterministic Text to SQL agent pipeline for enterprise schemas: schema linking, foreign key based graph pruning, hybrid retrieval with RRF, query rewriting and Qwen 32B SQL generation. Also +2.2% execution accuracy on SPIDER. Presented at Northeast AI Agents Day, Jane Street NYC.</p>
+          <div class="metrics"><div><b>74.4%</b><span>join accuracy</span></div><div><b>+8.1%</b><span>BIRD join accuracy</span></div></div>
           <a class="go" href="https://www.linkedin.com/in/kulkarni-mayur/overlay/Project/995848006/treasury/?profileId=ACoAACgGRRkBLuyeQvr8HUDaJLidkkbW9K9m_5A" target="_blank" rel="noopener">View project &#8599;</a>
         </article>
-        <article class="proj">
-          <p class="kicker">Privacy &middot; AI security</p>
+        <article class="proj featured">
+          <p class="kicker"><span class="star">Featured</span> Privacy &middot; AI security &middot; Jun 2026</p>
           <h3><a href="https://github.com/mayursk2000/LLM_based_Gen_AI/blob/main/SafeCoarsen_Research_Report.pdf" target="_blank" rel="noopener">SafeCoarsen: Privacy First Analytics for LLM Agents</a></h3>
-          <p>A sqlglot guardrail for natural language analytics. It rewrites agent generated SQL so results never expose groups small enough to identify a person, and enforces access policies along the way.</p>
-          <p class="nums"><b>537 / 537</b> violations repaired &middot; <b>47 ms</b> median rewrite</p>
+          <p>A Python and sqlglot guardrail that rewrites LLM generated SQL to merge unsafe result groups and enforce privacy policies, so agents can answer analytics questions without exposing individuals.</p>
+          <div class="metrics"><div><b>537 / 537</b><span>privacy violations repaired</span></div><div><b>47 ms</b><span>median rewrite latency</span></div></div>
           <a class="go" href="https://github.com/mayursk2000/LLM_based_Gen_AI/blob/main/SafeCoarsen_Research_Report.pdf" target="_blank" rel="noopener">Read the research report &#8599;</a>
         </article>
         <article class="proj">
-          <p class="kicker">Model training</p>
+          <p class="kicker">Model training &middot; Oct 2025</p>
           <h3><a href="https://drive.google.com/file/d/1vMvYtgOMPxFTMJ2iMu1K7h6Hjr1jj3Yk/view?usp=sharing" target="_blank" rel="noopener">TinyGPT: Pretraining + RLHF Alignment from Scratch</a></h3>
-          <p>A 60M parameter GPT-2 style transformer trained from scratch on TinyStories, then aligned with SFT, a reward model and policy optimization over 50K+ preference pairs.</p>
-          <p class="nums"><b>32%</b> lower perplexity &middot; <b>+27%</b> alignment score</p>
+          <p>A 60M parameter GPT-2 style transformer built and trained from scratch in PyTorch, then aligned with SFT, reward modeling and REINFORCE over 50K+ preference pairs.</p>
+          <div class="metrics"><div><b>32%</b><span>lower perplexity</span></div><div><b>+27%</b><span>VADER sentiment</span></div></div>
           <a class="go" href="https://drive.google.com/file/d/1vMvYtgOMPxFTMJ2iMu1K7h6Hjr1jj3Yk/view?usp=sharing" target="_blank" rel="noopener">Read the report &#8599;</a>
         </article>
         <article class="proj">
-          <p class="kicker">RAG &middot; AWS Bedrock</p>
+          <p class="kicker">RAG &middot; AWS Bedrock &middot; Sep to Oct 2025</p>
           <h3>Release Intelligence with Bedrock</h3>
-          <p>Reads a GitHub repo's history, detects breaking changes, suggests semantic versions and writes release notes, migration guides and security bulletins.</p>
-          <p class="nums"><b>90%</b> less manual release work</p>
+          <p>A Python, Streamlit and AWS Bedrock platform that reads a GitHub repo's history, detects breaking changes, suggests semantic versions and writes release notes and migration guides.</p>
+          <div class="metrics"><div><b>90%</b><span>less manual release work</span></div><div><b>104</b><span>commits analyzed</span></div></div>
         </article>
       </div>
     </section>

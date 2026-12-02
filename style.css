@@ -285,6 +285,22 @@ a.go { align-self: flex-start; }
 a.plain-link { color: var(--fg); }
 a.plain-link:hover { color: var(--accent); }
 
+/* projects v2: symmetric 2x2, featured row on top */
+.proj .kicker { font-size: 0.7rem; }
+.proj.featured { border-top: 3px solid var(--accent); }
+.proj.featured h3 { font-size: 1.12rem; }
+.star {
+  display: inline-block; margin-right: 6px; padding: 2px 6px;
+  background: var(--accent); color: var(--accent-ink); letter-spacing: 0.04em;
+}
+.metrics { display: grid; grid-template-columns: 1fr 1fr; margin-top: auto; border-top: 1px solid var(--line); }
+.metrics div { padding: 10px 0 2px; display: flex; flex-direction: column; }
+.metrics div + div { padding-left: 14px; border-left: 1px solid var(--line); }
+.metrics b { font: 600 1.05rem var(--mono); color: var(--accent); }
+.proj.featured .metrics b { font-size: 1.3rem; }
+.metrics span { font-size: 0.76rem; color: var(--muted); line-height: 1.35; }
+.proj:not(.featured) p:not(.kicker) { font-size: 0.86rem; }
+
 /* RESPONSIVE */
 @media (max-width: 1024px) {
   .projects { grid-template-columns: 1fr 1fr; }
