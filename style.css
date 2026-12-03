@@ -305,6 +305,16 @@ a.plain-link:hover { color: var(--accent); }
 .ach-list li { margin-bottom: 6px; }
 .ach-list li::marker { color: var(--accent); }
 
+/* inline links: quiet until hovered */
+a.xl { color: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent); text-decoration-thickness: 1px; text-underline-offset: 3px; transition: color .15s, text-decoration-color .15s; }
+a.xl:hover { color: var(--accent); text-decoration-color: var(--accent); }
+a.logo { transition: border-color .2s var(--ease), transform .2s var(--ease); }
+a.logo:hover { border-color: var(--accent); transform: translateY(-1px); }
+a.venue { text-decoration: none; }
+a.venue:hover { filter: brightness(1.12); text-decoration: none; }
+a.ach-logo { transition: border-color .2s; }
+a.ach-logo:hover { border-color: var(--accent); }
+
 /* RESPONSIVE */
 @media (max-width: 1024px) {
   .projects { grid-template-columns: 1fr 1fr; }
