@@ -34,7 +34,7 @@
         "@id": "https://mayursk2000.github.io/#page",
         "url": "https://mayursk2000.github.io/",
         "name": "Mayur Kulkarni | AI Engineer at Columbia, ex Adobe and Cisco",
-        "dateModified": "2026-12-04T09:00:00-05:00",
+        "dateModified": "2026-12-18T09:00:00-05:00",
         "mainEntity": { "@id": "https://mayursk2000.github.io/#person" }
       },
       {
@@ -163,7 +163,7 @@
       <p class="lede">I'm <b>Mayur Kulkarni</b>. I build production AI systems where <b>agentic AI</b>, <b>data infrastructure</b> and <b>reliable software engineering</b> meet.</p>
       <dl class="about">
         <dt>Industry</dt>
-        <dd>At <b><a class="xl" href="https://www.adobe.com/" target="_blank" rel="noopener">Adobe</a></b> I shipped a Text to SQL agent to business teams, plus the evaluation and observability tooling to keep it trustworthy in production.</dd>
+        <dd>At <b><a class="xl" href="https://www.adobe.com/" target="_blank" rel="noopener">Adobe</a></b> I built a platform supporting <b>30+ production agents</b>, a Text to SQL agent that cut market-sizing analysis from hours to <b>~30 seconds</b>, and the evaluation framework used before each release.</dd>
         <dt>Research</dt>
         <dd>At <a class="xl" href="https://www.columbia.edu/" target="_blank" rel="noopener">Columbia's</a> <b><a class="xl" href="https://daplab.cs.columbia.edu/" target="_blank" rel="noopener">DAPLab</a></b> I make LLM agents safer and more reliable by enforcing policy at runtime, borrowing ideas from databases. Published at <b><a class="xl" href="https://vldb.org/2026/" target="_blank" rel="noopener">VLDB</a></b> and <b><a class="xl" href="https://2026.emnlp.org/" target="_blank" rel="noopener">EMNLP</a></b>.</dd>
         <dt>Before</dt>
@@ -185,9 +185,9 @@
           <div class="row"><h3><a class="plain-link" href="https://www.adobe.com/" target="_blank" rel="noopener">Adobe</a></h3><span class="when">Jun 2026 to Sep 2026</span></div>
           <p class="role">AI Engineer Intern, AI Strategy &amp; Innovation <span class="muted">&middot; San Jose, CA</span></p>
           <ul>
-            <li>Embedded with Growth and Marketing stakeholders to translate business requirements into a production <b>Text to SQL agent</b> and platform extensions using <a class="xl" href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener">FastAPI</a>, <a class="xl" href="https://github.com/pgvector/pgvector" target="_blank" rel="noopener">pgvector</a>, <a class="xl" href="https://www.databricks.com/" target="_blank" rel="noopener">Databricks</a> and <a class="xl" href="https://azure.microsoft.com/products/kubernetes-service" target="_blank" rel="noopener">Azure Kubernetes</a>. Grounded in business context to enable population slicing across <b>~5B people</b>, with streamed responses and agent driven <a class="xl" href="https://react.dev/" target="_blank" rel="noopener">React</a> UI updates.</li>
-            <li>Engineered a reusable Python <b>evaluation and observability framework</b> for single and multi turn agents, measuring retrieval precision and recall, SQL accuracy, and rubric based LLM assessments of citation support and response quality. Traced tool calls, failures, latency and token usage to catch regressions <b>before production rollout</b>.</li>
-            <li>Contributed to <b>Project Neuron</b>, an agentic context graph platform that turns 30 days of communication across 4 enterprise data sources into a daily synced knowledge graph. Piloted it with users before a team wide rollout.</li>
+            <li><b>Agent platform:</b> Built the platform and API endpoints that now support <b>30+ production agents</b>. A shared FastAPI service handles agent registration, memory, tool routing and authentication, backed by pgvector and Databricks on Azure Kubernetes, with SSE streaming for live responses.</li>
+            <li><b>Market sizing:</b> Built a production <b>Text to SQL agent</b> with Growth and Marketing, grounded in company business definitions. Cut analysis across a <b>5B-person population from a few hours to ~30 seconds</b>, with answers streamed into an agent driven React UI.</li>
+            <li><b>Evaluation:</b> Wrote the Python evaluation framework the team runs before every release. It scores retrieval precision and recall, SQL accuracy and rubric based LLM citation checks, and traces tool calls, latency and token usage to catch regressions.</li>
           </ul>
         </div>
       </article>
