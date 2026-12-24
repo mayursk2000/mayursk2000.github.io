@@ -219,6 +219,7 @@ a.proj { color: inherit; }
 .proj h3 a { color: var(--fg); }
 .proj h3 a:hover { color: var(--accent); }
 a.go { align-self: flex-start; }
+.project-links { display: flex; flex-wrap: wrap; gap: 16px; }
 
 /* sidebar headline + socials */
 .headline { font-size: 1.12rem; line-height: 1.45; font-weight: 600; color: var(--fg); margin: 4px 0 10px; letter-spacing: -0.01em; }

@@ -34,7 +34,7 @@
         "@id": "https://mayursk2000.github.io/#page",
         "url": "https://mayursk2000.github.io/",
         "name": "Mayur Kulkarni | AI Engineer at Columbia, ex Adobe and Cisco",
-        "dateModified": "2026-12-18T09:00:00-05:00",
+        "dateModified": "2026-12-24",
         "mainEntity": { "@id": "https://mayursk2000.github.io/#person" }
       },
       {
@@ -160,18 +160,18 @@
     <!-- 00 ABOUT -->
     <section id="about">
       <header class="sec-head"><i>00</i><h2>About</h2></header>
-      <p class="lede">I'm <b>Mayur Kulkarni</b>. I build production AI systems where <b>agentic AI</b>, <b>data infrastructure</b> and <b>reliable software engineering</b> meet.</p>
+      <p class="lede">I'm <b>Mayur Kulkarni</b>. I build <b>production LLM agents and data systems</b>.</p>
       <dl class="about">
         <dt>Industry</dt>
-        <dd>At <b><a class="xl" href="https://www.adobe.com/" target="_blank" rel="noopener">Adobe</a></b> I built a platform supporting <b>30+ production agents</b>, a Text to SQL agent that cut market-sizing analysis from hours to <b>~30 seconds</b>, and the evaluation framework used before each release.</dd>
+        <dd>At <b><a class="xl" href="https://www.adobe.com/" target="_blank" rel="noopener">Adobe</a></b>, built a platform for <b>30+ production agents</b>, a Text to SQL agent delivering answers in <b>~30 seconds</b>, and release evaluations.</dd>
         <dt>Research</dt>
-        <dd>At <a class="xl" href="https://www.columbia.edu/" target="_blank" rel="noopener">Columbia's</a> <b><a class="xl" href="https://daplab.cs.columbia.edu/" target="_blank" rel="noopener">DAPLab</a></b> I make LLM agents safer and more reliable by enforcing policy at runtime, borrowing ideas from databases. Published at <b><a class="xl" href="https://vldb.org/2026/" target="_blank" rel="noopener">VLDB</a></b> and <b><a class="xl" href="https://2026.emnlp.org/" target="_blank" rel="noopener">EMNLP</a></b>.</dd>
+        <dd><a class="xl" href="https://dataflowcontrol.github.io/index.html" target="_blank" rel="noopener">Data Flow Control</a> for safer LLM agents at <b><a class="xl" href="https://daplab.cs.columbia.edu/" target="_blank" rel="noopener">Columbia DAPLab</a></b>. Published at <b><a class="xl" href="https://vldb.org/2026/" target="_blank" rel="noopener">VLDB</a></b> and <b><a class="xl" href="https://2026.emnlp.org/" target="_blank" rel="noopener">EMNLP</a></b>.</dd>
         <dt>Before</dt>
-        <dd>Software Engineer II on <b><a class="xl" href="https://www.cisco.com/" target="_blank" rel="noopener">Cisco's</a></b> <a class="xl" href="https://www.webex.com/" target="_blank" rel="noopener">Webex</a> Cloud Platforms team, working across LLM powered log intelligence, cloud infrastructure, observability, CI/CD and security.</dd>
+        <dd>Software Engineer II at <b><a class="xl" href="https://www.cisco.com/" target="_blank" rel="noopener">Cisco</a></b> <a class="xl" href="https://www.webex.com/" target="_blank" rel="noopener">Webex</a>: log intelligence, cloud orchestration, observability and security.</dd>
         <dt>Academics</dt>
         <dd>MS in Data Science and AI at <b><a class="xl" href="https://www.columbia.edu/" target="_blank" rel="noopener">Columbia</a></b> and TA for LLM Based Generative AI. B.Tech from <b><a class="xl" href="https://www.iitg.ac.in/" target="_blank" rel="noopener">IIT Guwahati</a></b> as an Institute Merit Scholar.</dd>
         <dt>Interests</dt>
-        <dd><b>AI:</b> LLM agents, Text to SQL, retrieval, evaluation and AI safety.<br><b>Systems:</b> distributed systems, database internals and query processing, backend and platform engineering, concurrency, observability and cloud infrastructure.</dd>
+        <dd>LLM agents, Text to SQL, evaluation, AI safety, databases and distributed systems.</dd>
       </dl>
     </section>
 
@@ -185,9 +185,9 @@
           <div class="row"><h3><a class="plain-link" href="https://www.adobe.com/" target="_blank" rel="noopener">Adobe</a></h3><span class="when">Jun 2026 to Sep 2026</span></div>
           <p class="role">AI Engineer Intern, AI Strategy &amp; Innovation <span class="muted">&middot; San Jose, CA</span></p>
           <ul>
-            <li><b>Agent platform:</b> Built the platform and API endpoints that now support <b>30+ production agents</b>. A shared FastAPI service handles agent registration, memory, tool routing and authentication, backed by pgvector and Databricks on Azure Kubernetes, with SSE streaming for live responses.</li>
-            <li><b>Market sizing:</b> Built a production <b>Text to SQL agent</b> with Growth and Marketing, grounded in company business definitions. Cut analysis across a <b>5B-person population from a few hours to ~30 seconds</b>, with answers streamed into an agent driven React UI.</li>
-            <li><b>Evaluation:</b> Wrote the Python evaluation framework the team runs before every release. It scores retrieval precision and recall, SQL accuracy and rubric based LLM citation checks, and traces tool calls, latency and token usage to catch regressions.</li>
+            <li><b>Agent platform:</b> Built FastAPI services for <b>30+ production agents</b>: registration, memory, tool routing, authentication and SSE streaming. Backed by pgvector and Databricks on Azure Kubernetes.</li>
+            <li><b>Market sizing:</b> Built a production <b>Text to SQL agent</b> for Growth and Marketing. Cut analysis over a <b>5B-person population from hours to ~30 seconds</b>, grounded in business definitions and streamed to React.</li>
+            <li><b>Evaluation:</b> Built Python release checks for retrieval, SQL accuracy and citation quality, with tool-call, latency and token tracing.</li>
           </ul>
         </div>
       </article>
@@ -200,16 +200,16 @@
             <div class="step">
               <div class="step-head"><span class="step-role">Software Engineer II</span><span class="when">Jan 2024 to Jul 2025</span></div>
               <ul>
-                <li>Built an <b>AI powered log inference service</b> using Java, <a class="xl" href="https://spring.io/projects/spring-boot" target="_blank" rel="noopener">Spring Boot</a> and a locally hosted LLM to correlate related failures across <b>100K+ daily logs</b> and identify likely root causes, reducing incident resolution time by <b>40%</b>.</li>
-                <li>Integrated enterprise observability for component nodes with <a class="xl" href="https://www.appdynamics.com/" target="_blank" rel="noopener">AppDynamics</a>, supporting distributed tracing and real time performance analytics.</li>
-                <li><b>Led a team of 5 engineers</b> to build an automated security pipeline integrating Cisco Corona and SOLIS scans for artifact and dependency vulnerability detection and Bill of Materials (BOM) reporting, reducing analysis time from <b>2 days to 15 minutes</b>.</li>
+                <li>Built a Java/<a class="xl" href="https://spring.io/projects/spring-boot" target="_blank" rel="noopener">Spring Boot</a> service using a local LLM to correlate <b>100K+ daily logs</b> and identify root causes, cutting incident resolution time by <b>40%</b>.</li>
+                <li>Added distributed tracing and performance analytics with <a class="xl" href="https://www.appdynamics.com/" target="_blank" rel="noopener">AppDynamics</a>.</li>
+                <li><b>Led 5 engineers</b> to automate Corona/SOLIS vulnerability scans and Bill of Materials reporting, cutting analysis from <b>2 days to 15 minutes</b>.</li>
               </ul>
             </div>
             <div class="step">
               <div class="step-head"><span class="step-role">Software Engineer I</span><span class="when">Aug 2022 to Jan 2024</span></div>
               <ul>
-                <li>Developed features for a <b>cloud orchestration platform</b>, integrating a Java CLI, REST based control plane and <a class="xl" href="https://www.docker.com/" target="_blank" rel="noopener">Dockerized</a> <a class="xl" href="https://www.ansible.com/" target="_blank" rel="noopener">Ansible</a> workers to automate provisioning, deployment and configuration management for up to <b>48,000 nodes</b>.</li>
-                <li>Debugged and optimized a Python test automation framework running parallel API and regression tests across distributed CentOS and Windows cluster nodes, reducing flakiness and improving validation quality from <b>62% to 95%</b>.</li>
+                <li>Built Java CLI, REST control-plane and <a class="xl" href="https://www.docker.com/" target="_blank" rel="noopener">Docker</a>/<a class="xl" href="https://www.ansible.com/" target="_blank" rel="noopener">Ansible</a> orchestration features for provisioning and deploying up to <b>48,000 nodes</b>.</li>
+                <li>Improved Python API and regression tests across CentOS and Windows clusters, raising validation quality from <b>62% to 95%</b>.</li>
               </ul>
             </div>
           </div>
@@ -222,8 +222,8 @@
           <div class="row"><h3><a class="plain-link" href="https://www.crio.do/" target="_blank" rel="noopener">Crio.Do</a></h3><span class="when">Feb 2022 to Jun 2022</span></div>
           <p class="role">Backend Engineer Intern <span class="muted">&middot; Bangalore, India</span></p>
           <ul>
-            <li>Built the <b>starter code frameworks, reference designs and solutions</b> for the ed tech platform's backend projects, including a Spring Boot food ordering app (REST APIs, <a class="xl" href="https://www.mongodb.com/" target="_blank" rel="noopener">MongoDB</a>, <a class="xl" href="https://redis.io/" target="_blank" rel="noopener">Redis</a>) and a Java stock portfolio library (strategy and adapter patterns).</li>
-            <li>Set up <b>automated unit test suites</b> that evaluate learner submissions against the reference solutions.</li>
+            <li>Built <b>starter code and reference solutions</b> for backend projects: a Spring Boot food-ordering app with <a class="xl" href="https://www.mongodb.com/" target="_blank" rel="noopener">MongoDB</a>/<a class="xl" href="https://redis.io/" target="_blank" rel="noopener">Redis</a> and a Java stock-portfolio library.</li>
+            <li>Automated unit tests to evaluate learner submissions against reference solutions.</li>
           </ul>
         </div>
       </article>
@@ -238,18 +238,18 @@
         <div class="body">
           <div class="row"><h3><a class="plain-link" href="https://daplab.cs.columbia.edu/" target="_blank" rel="noopener">Data, Agents, and Processes Lab (DAPLab)</a> <span class="muted">&middot; Columbia</span></h3><span class="when">Jan 2026 to present</span></div>
           <p class="role">Graduate Research Assistant</p>
-          <p class="focus">DAPLab builds the systems and infrastructure that let AI agents <b>safely and reliably</b> automate real work. My focus is <b>data flow control</b>: enforcing policy on what an agent does at runtime, and steering it to recover instead of just blocking it.</p>
+          <p class="focus">I build <b><a class="xl" href="https://dataflowcontrol.github.io/index.html" target="_blank" rel="noopener">Data Flow Control</a></b> systems that enforce agent policies at runtime and guide recovery after violations.</p>
           <ul class="research-list">
             <li>
               <a class="venue" href="https://vldb.org/2026/" target="_blank" rel="noopener">VLDB 2026</a>
               <div>
-                <p><b>Agent safety.</b> Co-authored <a href="https://www.novasworkshop.org/accepted-papers" target="_blank" rel="noopener">Deterministic Data Flow Control Improves Agent Utility and Reduces Safety Violations</a>. Cuts attack success by up to <b>67%</b> across 4 safety benchmarks, ahead of <b>9 state of the art defenses</b>.</p>
+                <p>Co-authored <a href="https://www.novasworkshop.org/accepted-papers" target="_blank" rel="noopener">Deterministic Data Flow Control Improves Agent Utility and Reduces Safety Violations</a>. Up to <b>67% lower attack success</b> across 4 benchmarks, ahead of <b>9 defenses</b>.</p>
               </div>
             </li>
             <li>
               <a class="venue" href="https://2026.emnlp.org/" target="_blank" rel="noopener">EMNLP 2026</a>
               <div>
-                <p><b>Safety without losing utility.</b> Co-authored <a href="https://openreview.net/forum?id=zr97LmuI1t" target="_blank" rel="noopener">Environment Steering</a>. Provenance aware runtime enforcement plus constraint aware retries steer agents back to safe paths: <b>0% attack success</b> on AgentDyn while task success goes up.</p>
+                <p>Co-authored <a href="https://openreview.net/forum?id=zr97LmuI1t" target="_blank" rel="noopener">Environment Steering</a>. Runtime enforcement and constraint-aware retries achieved <b>0% attack success</b> on AgentDyn while improving task success.</p>
               </div>
             </li>
           </ul>
@@ -305,28 +305,32 @@
         <article class="proj featured">
           <p class="kicker"><span class="star">Featured</span> Text to SQL &middot; Apr to May 2026</p>
           <h3><a href="https://www.linkedin.com/in/kulkarni-mayur/overlay/Project/995848006/treasury/?profileId=ACoAACgGRRkBLuyeQvr8HUDaJLidkkbW9K9m_5A" target="_blank" rel="noopener">Jane Street x Deterministic Schema Linking &amp; Graph Based Query Synthesis</a></h3>
-          <p>A deterministic Text to SQL agent pipeline for enterprise schemas: schema linking, foreign key based graph pruning, hybrid retrieval with RRF, query rewriting and <a class="xl" href="https://qwenlm.github.io/" target="_blank" rel="noopener">Qwen 32B</a> SQL generation. Also +2.2% execution accuracy on <a class="xl" href="https://yale-lily.github.io/spider" target="_blank" rel="noopener">SPIDER</a>. Presented at Northeast AI Agents Day, <a class="xl" href="https://www.janestreet.com/" target="_blank" rel="noopener">Jane Street</a> NYC.</p>
+          <p>Text to SQL pipeline combining schema linking, graph pruning, hybrid retrieval and <a class="xl" href="https://qwenlm.github.io/" target="_blank" rel="noopener">Qwen 32B</a>. Improved <a class="xl" href="https://yale-lily.github.io/spider" target="_blank" rel="noopener">SPIDER</a> execution accuracy by 2.2%. Presented at Northeast AI Agents Day, <a class="xl" href="https://www.janestreet.com/" target="_blank" rel="noopener">Jane Street</a> NYC.</p>
           <div class="metrics"><div><b>74.4%</b><span>join accuracy</span></div><div><b>+8.1%</b><span><a class="xl" href="https://bird-bench.github.io/" target="_blank" rel="noopener">BIRD</a> join accuracy</span></div></div>
           <a class="go" href="https://www.linkedin.com/in/kulkarni-mayur/overlay/Project/995848006/treasury/?profileId=ACoAACgGRRkBLuyeQvr8HUDaJLidkkbW9K9m_5A" target="_blank" rel="noopener">View project &#8599;</a>
         </article>
         <article class="proj featured">
           <p class="kicker"><span class="star">Featured</span> Privacy &middot; AI security &middot; Jun 2026</p>
-          <h3><a href="https://github.com/mayursk2000/LLM_based_Gen_AI/blob/main/SafeCoarsen_Research_Report.pdf" target="_blank" rel="noopener">SafeCoarsen: Privacy First Analytics for LLM Agents</a></h3>
-          <p>A Python and <a class="xl" href="https://github.com/tobymao/sqlglot" target="_blank" rel="noopener">sqlglot</a> guardrail that rewrites LLM generated SQL to merge unsafe result groups and enforce privacy policies, so agents can answer analytics questions without exposing individuals.</p>
+          <h3><a href="https://privacy-sql-demo.streamlit.app/" target="_blank" rel="noopener">SafeCoarsen: Privacy-Aware SQL Analytics</a></h3>
+          <p>Python/<a class="xl" href="https://github.com/tobymao/sqlglot" target="_blank" rel="noopener">sqlglot</a> layer that rewrites AI-generated SQL, combining small or low-diversity result groups to meet contributor-count and seniority-diversity policies.</p>
           <div class="metrics"><div><b>537 / 537</b><span>privacy violations repaired</span></div><div><b>47 ms</b><span>median rewrite latency</span></div></div>
-          <a class="go" href="https://github.com/mayursk2000/LLM_based_Gen_AI/blob/main/SafeCoarsen_Research_Report.pdf" target="_blank" rel="noopener">Read the research report &#8599;</a>
+          <div class="project-links">
+            <a class="go" href="https://privacy-sql-demo.streamlit.app/" target="_blank" rel="noopener">Try live demo &#8599;</a>
+            <a class="go" href="https://github.com/mayursk2000/Access_Control_Text2SQL/blob/main/docs/reports/SafeCoarsen_Research_Report.pdf" target="_blank" rel="noopener">Report &#8599;</a>
+            <a class="go" href="https://github.com/mayursk2000/Access_Control_Text2SQL" target="_blank" rel="noopener">Code &#8599;</a>
+          </div>
         </article>
         <article class="proj">
           <p class="kicker">Model training &middot; Oct 2025</p>
           <h3><a href="https://drive.google.com/file/d/1vMvYtgOMPxFTMJ2iMu1K7h6Hjr1jj3Yk/view?usp=sharing" target="_blank" rel="noopener">TinyGPT: Pretraining + RLHF Alignment from Scratch</a></h3>
-          <p>A 60M parameter GPT-2 style transformer built and trained from scratch in <a class="xl" href="https://pytorch.org/" target="_blank" rel="noopener">PyTorch</a>, then aligned with SFT, reward modeling and REINFORCE over 50K+ preference pairs.</p>
+          <p>Trained a 60M-parameter GPT-2-style model in <a class="xl" href="https://pytorch.org/" target="_blank" rel="noopener">PyTorch</a>, then aligned it with SFT, reward modeling and REINFORCE on 50K+ preference pairs.</p>
           <div class="metrics"><div><b>32%</b><span>lower perplexity</span></div><div><b>+27%</b><span>VADER sentiment</span></div></div>
           <a class="go" href="https://drive.google.com/file/d/1vMvYtgOMPxFTMJ2iMu1K7h6Hjr1jj3Yk/view?usp=sharing" target="_blank" rel="noopener">Read the report &#8599;</a>
         </article>
         <article class="proj">
           <p class="kicker">RAG &middot; AWS Bedrock &middot; Sep to Oct 2025</p>
           <h3>Release Intelligence with Bedrock</h3>
-          <p>A Python, <a class="xl" href="https://streamlit.io/" target="_blank" rel="noopener">Streamlit</a> and <a class="xl" href="https://aws.amazon.com/bedrock/" target="_blank" rel="noopener">AWS Bedrock</a> platform that reads a GitHub repo's history, detects breaking changes, suggests semantic versions and writes release notes and migration guides.</p>
+          <p>Python/<a class="xl" href="https://streamlit.io/" target="_blank" rel="noopener">Streamlit</a> app using <a class="xl" href="https://aws.amazon.com/bedrock/" target="_blank" rel="noopener">AWS Bedrock</a> to detect breaking changes in Git history and generate version suggestions, release notes and migration guides.</p>
           <div class="metrics"><div><b>90%</b><span>less manual release work</span></div><div><b>104</b><span>commits analyzed</span></div></div>
         </article>
       </div>
